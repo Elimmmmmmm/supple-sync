@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: supple_sync_db
+    environment:
+      POSTGRES_USER: supple
+      POSTGRES_PASSWORD: supple_dev
+      POSTGRES_DB: supple_sync
+    ports:
+      - "5433:5432"
+    volumes:
+      - supple_sync_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supple -d supple_sync"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  supple_sync_pgdata:

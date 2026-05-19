@@ -1,0 +1,219 @@
+{
+  "version": "0.1.0",
+  "note": "Phase 1 초기 시드. 출시 전 200개로 확장 예정.",
+  "products": [
+    {
+      "brand": "센트룸",
+      "name": "센트룸 우먼",
+      "manufacturer": "한국화이자",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_a", "amount": 800, "unit": "mcg" },
+        { "slug": "vit_d", "amount": 10, "unit": "mcg" },
+        { "slug": "vit_e", "amount": 12, "unit": "mg" },
+        { "slug": "vit_k", "amount": 30, "unit": "mcg" },
+        { "slug": "vit_c", "amount": 60, "unit": "mg" },
+        { "slug": "vit_b1", "amount": 1.4, "unit": "mg" },
+        { "slug": "vit_b2", "amount": 1.6, "unit": "mg" },
+        { "slug": "vit_b6", "amount": 1.5, "unit": "mg" },
+        { "slug": "vit_b9", "amount": 400, "unit": "mcg" },
+        { "slug": "vit_b12", "amount": 2.4, "unit": "mcg" },
+        { "slug": "calcium", "amount": 200, "unit": "mg" },
+        { "slug": "iron", "amount": 14, "unit": "mg" },
+        { "slug": "magnesium", "amount": 100, "unit": "mg" },
+        { "slug": "zinc", "amount": 8.5, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "센트룸",
+      "name": "센트룸 실버 50+",
+      "manufacturer": "한국화이자",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_a", "amount": 700, "unit": "mcg" },
+        { "slug": "vit_d", "amount": 20, "unit": "mcg" },
+        { "slug": "vit_b12", "amount": 25, "unit": "mcg" },
+        { "slug": "calcium", "amount": 220, "unit": "mg" },
+        { "slug": "magnesium", "amount": 100, "unit": "mg" },
+        { "slug": "zinc", "amount": 11, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "나우푸드",
+      "name": "오메가-3 1000mg",
+      "manufacturer": "NOW Foods",
+      "default_doses_per_day": 2,
+      "ingredients": [
+        { "slug": "omega3", "amount": 1000, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "솔가",
+      "name": "마그네슘 시트레이트 200mg",
+      "manufacturer": "Solgar",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "magnesium", "amount": 200, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "GNC",
+      "name": "비타민 C 1000",
+      "manufacturer": "GNC",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_c", "amount": 1000, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "GNC",
+      "name": "비타민 D3 1000IU",
+      "manufacturer": "GNC",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_d", "amount": 25, "unit": "mcg" }
+      ]
+    },
+    {
+      "brand": "정관장",
+      "name": "홍삼정 에브리타임",
+      "manufacturer": "KGC인삼공사",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "ginseng", "amount": 2000, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "덴프스",
+      "name": "멀티 프로바이오틱스",
+      "manufacturer": "Denps",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "probiotics", "amount": 10, "unit": "billion CFU" }
+      ]
+    },
+    {
+      "brand": "라이프익스텐션",
+      "name": "Two-Per-Day 멀티비타민",
+      "manufacturer": "Life Extension",
+      "default_doses_per_day": 2,
+      "ingredients": [
+        { "slug": "vit_a", "amount": 1500, "unit": "mcg" },
+        { "slug": "vit_c", "amount": 470, "unit": "mg" },
+        { "slug": "vit_d", "amount": 50, "unit": "mcg" },
+        { "slug": "vit_e", "amount": 67, "unit": "mg" },
+        { "slug": "vit_b12", "amount": 600, "unit": "mcg" },
+        { "slug": "biotin", "amount": 3000, "unit": "mcg" },
+        { "slug": "zinc", "amount": 25, "unit": "mg" },
+        { "slug": "selenium", "amount": 200, "unit": "mcg" }
+      ]
+    },
+    {
+      "brand": "코스트코",
+      "name": "커클랜드 코엔자임 Q10 100mg",
+      "manufacturer": "Kirkland",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "coq10", "amount": 100, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "퓨리탄프라이드",
+      "name": "루테인 20mg",
+      "manufacturer": "Puritan's Pride",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "lutein", "amount": 20, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "닥터스베스트",
+      "name": "비타민 K2 MK-7",
+      "manufacturer": "Doctor's Best",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_k", "amount": 100, "unit": "mcg" }
+      ]
+    },
+    {
+      "brand": "나우푸드",
+      "name": "비타민 B-100 컴플렉스",
+      "manufacturer": "NOW Foods",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "vit_b1", "amount": 100, "unit": "mg" },
+        { "slug": "vit_b2", "amount": 100, "unit": "mg" },
+        { "slug": "vit_b3", "amount": 100, "unit": "mg" },
+        { "slug": "vit_b6", "amount": 100, "unit": "mg" },
+        { "slug": "vit_b9", "amount": 400, "unit": "mcg" },
+        { "slug": "vit_b12", "amount": 100, "unit": "mcg" },
+        { "slug": "biotin", "amount": 100, "unit": "mcg" }
+      ]
+    },
+    {
+      "brand": "솔가",
+      "name": "철분 (헴철) 27mg",
+      "manufacturer": "Solgar",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "iron", "amount": 27, "unit": "mg" },
+        { "slug": "vit_c", "amount": 60, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "나우푸드",
+      "name": "멜라토닌 3mg",
+      "manufacturer": "NOW Foods",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "melatonin", "amount": 3, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "닥터린",
+      "name": "프리미엄 콜라겐",
+      "manufacturer": "닥터린",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "collagen", "amount": 1000, "unit": "mg" },
+        { "slug": "vit_c", "amount": 100, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "스완슨",
+      "name": "아쉬와간다 KSM-66",
+      "manufacturer": "Swanson",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "ashwagandha", "amount": 600, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "스완슨",
+      "name": "커큐민 (강황) 700mg",
+      "manufacturer": "Swanson",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "curcumin", "amount": 700, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "닥터스베스트",
+      "name": "마그네슘 글리시네이트 200mg",
+      "manufacturer": "Doctor's Best",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "magnesium", "amount": 200, "unit": "mg" }
+      ]
+    },
+    {
+      "brand": "굿네이쳐",
+      "name": "유산균 30종",
+      "manufacturer": "굿네이쳐",
+      "default_doses_per_day": 1,
+      "ingredients": [
+        { "slug": "probiotics", "amount": 100, "unit": "billion CFU" }
+      ]
+    }
+  ]
+}
